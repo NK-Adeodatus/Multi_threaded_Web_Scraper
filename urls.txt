@@ -1,0 +1,11 @@
+# Multi-threaded Web Scraper — URL List
+# ----------------------------------------
+# One URL per line.
+# Lines starting with '#' are comments and are ignored.
+# The scraper spawns one thread per URL.
+
+https://example.com
+https://httpbin.org/html
+https://httpbin.org/get
+https://www.iana.org/domains/reserved
+https://httpbin.org/status/200

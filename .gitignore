@@ -1,0 +1,15 @@
+# Build Artifacts
+scraper
+*.o
+
+# Scraper Output
+output/
+
+# OS Specific
+.DS_Store
+
+# Editor Artifacts
+.vscode/
+.history
+*.swp
+*~
